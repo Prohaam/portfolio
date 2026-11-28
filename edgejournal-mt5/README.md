@@ -4,6 +4,16 @@
 
 Most trading journals ask you to type notes after every trade. EdgeJournal starts from the history you already have and shows which habits are costing you money.
 
+## Screenshots
+
+From the MQL5 Market listing, taken on a live demo account.
+
+<a href="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-3089.jpg"><img src="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-3089.jpg" alt="EdgeJournal screenshot 1 (live demo account)" width="49%"></a>
+<a href="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-9205.jpg"><img src="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-9205.jpg" alt="EdgeJournal screenshot 2 (live demo account)" width="49%"></a>
+<a href="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-5383.jpg"><img src="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-5383.jpg" alt="EdgeJournal screenshot 3 (live demo account)" width="49%"></a>
+<a href="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-9314.jpg"><img src="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-9314.jpg" alt="EdgeJournal screenshot 4 (live demo account)" width="49%"></a>
+<a href="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-6702.jpg"><img src="https://c.mql5.com/31/2660/edgejournal-habit-analyzer-mt5-screen-6702.jpg" alt="EdgeJournal screenshot 5 (live demo account)" width="49%"></a>
+
 ## What it does
 
 - Reads your closed MT5 positions and flags four habits:
