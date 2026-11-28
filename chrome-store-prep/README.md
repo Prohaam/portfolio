@@ -1,6 +1,6 @@
 # Chrome Web Store Prep From Your Code
 
-**Type:** Claude skill
+**Type:** Claude skill · **Get it:** [Agensi](https://www.agensi.io/skills/chrome-web-store-prep-from-your-code) · 9.99 USD one-time
 
 Chrome Web Store reviewers compare what you declare with what your code does. Unused permissions, a CDN script or a forgotten analytics ping are common reasons for rejection.
 
