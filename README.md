@@ -25,4 +25,4 @@ The full source of paid tools is not published here.
 - **No invented claims.** Tools leave placeholders instead of guessing, and trading tools analyze; they don't predict.
 - **Local first.** Skills run their scripts on your machine with no network access unless a page says otherwise.
 
-Contact: [X @RadioBossfight](https://x.com/RadioBossfight)
+Contact: [X @RadioBossfight](https://x.com/RadioBossfight) · All prompts: [PromptBase/proham](https://promptbase.com/profile/proham)
