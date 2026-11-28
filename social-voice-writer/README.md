@@ -1,6 +1,6 @@
 # Social Voice Writer: Posts Nobody Can Tell Are AI
 
-**Type:** Claude skill · **Get it:** Agensi (full version, plus a free lite version)
+**Type:** Claude skill · **Get it:** [Agensi](https://www.agensi.io/skills/posts-nobody-can-tell-are-ai-claude-writes-in-your-voice) · 7 USD one-time (a free lite version is also on Agensi)
 
 Writes social posts that sound like you, not like a chatbot. Specific beats polished.
 
