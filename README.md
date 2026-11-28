@@ -8,7 +8,7 @@ The full source of paid tools is not published here.
 |---|---|---|
 | [EdgeJournal](edgejournal-mt5/) | MT5 utility that shows which trading habits cost you money | Live on MQL5 Market |
 | [Ship It](ship-it-launch-kit/) | Claude skill: launch copy written from your actual code | [Live on Agensi](https://www.agensi.io/skills/launch-copy-from-your-code) |
-| [README Reality Check](readme-reality-check/) | Claude skill: does your README match your code? | Built and tested (free) |
+| [README Reality Check](readme-reality-check/) | Claude skill: does your README match your code? | [Free on Agensi](https://www.agensi.io/creators/proham) |
 | [Chrome Store Prep](chrome-store-prep/) | Claude skill: Chrome Web Store permissions, privacy answers and listing from your code | [Live on Agensi](https://www.agensi.io/skills/chrome-web-store-prep-from-your-code) |
 | [Receipts to Expense Report](receipts-to-expense-report/) | Claude skill: receipt photos to an Excel report with formula totals | Built and tested |
 | [Skill Doctor](skill-doctor/) | Claude skill: audit, fix and security-check any Claude skill | [Live on Agensi](https://www.agensi.io/skills/skill-doctor-audit-fix-and-security-check-any-claude-skill) |
@@ -25,4 +25,4 @@ The full source of paid tools is not published here.
 - **No invented claims.** Tools leave placeholders instead of guessing, and trading tools analyze; they don't predict.
 - **Local first.** Skills run their scripts on your machine with no network access unless a page says otherwise.
 
-Contact: [X @RadioBossfight](https://x.com/RadioBossfight) · All prompts: [PromptBase/proham](https://promptbase.com/profile/proham)
+Contact: [X @RadioBossfight](https://x.com/RadioBossfight) · All skills: [Agensi/proham](https://www.agensi.io/creators/proham) · All prompts: [PromptBase/proham](https://promptbase.com/profile/proham)

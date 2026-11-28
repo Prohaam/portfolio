@@ -1,6 +1,6 @@
 # Classroom Quest: Quiz Games for Any Lesson
 
-**Type:** Claude skill and prompt · **Try it:** [play five demo games](https://tranquil-paletas-c06b6c.netlify.app) · Live on Agensi and PromptBase
+**Type:** Claude skill and prompt · **Try it:** [play five demo games](https://tranquil-paletas-c06b6c.netlify.app) · Live on [Agensi](https://www.agensi.io/creators/proham) ("Quiz Game Builder For Any Topic And Age", 9 USD) and PromptBase
 
 Tell Claude the topic and your students' age. You get one game file that opens in any browser on the classroom computer, even offline.
 

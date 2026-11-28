@@ -1,6 +1,6 @@
 # README Reality Check: Does Your README Match Your Code?
 
-**Type:** Claude skill · free
+**Type:** Claude skill · **Get it:** free on [Agensi](https://www.agensi.io/creators/proham) as "README vs Code Checker"
 
 READMEs drift: features that were never finished, a setup command that was renamed, an env var nobody documented. This skill reads your README and your code side by side.
 
