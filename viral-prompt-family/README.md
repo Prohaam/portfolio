@@ -12,6 +12,10 @@ Five prompts for creators, each with a fixed output structure and no invented fa
 | 4 | Analytics Translator | What your numbers mean, with the math shown, a confidence level and 14-day experiments |
 | 5 | Creator Content System | A weekly content rhythm that fits the hours you actually have |
 
+## Also live on PromptBase
+
+- [Viral Social Media Script Generator](https://promptbase.com/prompt/viral-social-media-script-generator) (5.99 USD): three hook options, a timed script with visual directions, a call to action, and a caption with hashtags for Instagram, LinkedIn and TikTok.
+
 ## How they were tested
 
 Each prompt ran on two different inputs in fresh Claude Sonnet chats: 10 runs, all passed after fixes. The fixes targeted what models get wrong most often: miscounting words in long text, inventing "helpful" experiences in the user's mouth, and keeping two sections consistent with each other.
