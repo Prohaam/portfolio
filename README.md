@@ -11,7 +11,7 @@ The full source of paid tools is not published here.
 | [README Reality Check](readme-reality-check/) | Claude skill: does your README match your code? | Built and tested (free) |
 | [Chrome Store Prep](chrome-store-prep/) | Claude skill: Chrome Web Store permissions, privacy answers and listing from your code | [Live on Agensi](https://www.agensi.io/skills/chrome-web-store-prep-from-your-code) |
 | [Receipts to Expense Report](receipts-to-expense-report/) | Claude skill: receipt photos to an Excel report with formula totals | Built and tested |
-| [Skill Doctor](skill-doctor/) | Claude skill: audit, fix and security-check any Claude skill | Built and tested |
+| [Skill Doctor](skill-doctor/) | Claude skill: audit, fix and security-check any Claude skill | [Live on Agensi](https://www.agensi.io/skills/skill-doctor-audit-fix-and-security-check-any-claude-skill) |
 | [Classroom Quest](classroom-quest/) | Claude skill: any lesson becomes a team quiz game | Live, [playable demo](https://tranquil-paletas-c06b6c.netlify.app) |
 | [KindReply](kindreply/) | Claude skill: kind, ready-to-send replies to customer messages for Etsy and Shopify sellers | [Live on Agensi](https://www.agensi.io/skills/kindreply-customer-reply-writer-for-etsy-shopify-sellers) |
 | [Social Voice Writer](social-voice-writer/) | Claude skill: social posts in your own voice | [Live on Agensi](https://www.agensi.io/skills/posts-nobody-can-tell-are-ai-claude-writes-in-your-voice) |

@@ -1,6 +1,6 @@
 # Skill Doctor: Audit, Fix and Security-Check Any Claude Skill
 
-**Type:** Claude skill
+**Type:** Claude skill · **Get it:** [Agensi](https://www.agensi.io/skills/skill-doctor-audit-fix-and-security-check-any-claude-skill) · 6.99 USD one-time
 
 Your skill looks fine, but Claude never uses it. Or you found a skill online and don't know what it really does. Skill Doctor opens every file and checks it.
 
