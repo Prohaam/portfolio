@@ -8,7 +8,7 @@ Five prompts for creators, each with a fixed output structure and no invented fa
 |---|---|---|
 | 1 | Viral Hook Lab | 10 hooks, each with first-second shot, on-screen text and an A/B test plan |
 | 2 | Short Video Director | A script with a word count per row and a shot list in filming order |
-| 3 | UGC Ad Script Kit | 5 ad formats, a creator brief and ad-safe rules |
+| 3 | [UGC Ad Script Kit](https://promptbase.com/prompt/viral-ugc-ad-script-kit-for-any-product-2) · **live, 4.99 USD** | 5 ad formats, a creator brief and ad-safe rules |
 | 4 | Analytics Translator | What your numbers mean, with the math shown, a confidence level and 14-day experiments |
 | 5 | Creator Content System | A weekly content rhythm that fits the hours you actually have |
 

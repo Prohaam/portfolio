@@ -15,7 +15,7 @@ The full source of paid tools is not published here.
 | [Classroom Quest](classroom-quest/) | Claude skill: any lesson becomes a team quiz game | Live, [playable demo](https://tranquil-paletas-c06b6c.netlify.app) |
 | [KindReply](kindreply/) | Claude skill: kind, ready-to-send replies to customer messages for Etsy and Shopify sellers | [Live on Agensi](https://www.agensi.io/skills/kindreply-customer-reply-writer-for-etsy-shopify-sellers) |
 | [Social Voice Writer](social-voice-writer/) | Claude skill: social posts in your own voice | [Live on Agensi](https://www.agensi.io/skills/posts-nobody-can-tell-are-ai-claude-writes-in-your-voice) |
-| [Viral Prompt Family](viral-prompt-family/) | Five prompts for hooks, short-video scripts, UGC ads, analytics, content planning | Submitted to PromptBase; [two prompts live](viral-prompt-family/#also-live-on-promptbase) |
+| [Viral Prompt Family](viral-prompt-family/) | Five prompts for hooks, short-video scripts, UGC ads, analytics, content planning | Submitted to PromptBase; [three prompts live](viral-prompt-family/#also-live-on-promptbase) |
 | [Deadlock Hero Shorts](deadlock-hero-shorts/) | My video pipeline: voiceover + gameplay to a finished 60-second Short | Used on my channel |
 
 ## How I build
