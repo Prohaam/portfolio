@@ -7,7 +7,7 @@ The full source of paid tools is not published here.
 | Project | What it is | Status |
 |---|---|---|
 | [EdgeJournal](edgejournal-mt5/) | MT5 utility that shows which trading habits cost you money | Live on MQL5 Market |
-| [Ship It](ship-it-launch-kit/) | Claude skill: launch copy written from your actual code | Built and tested |
+| [Ship It](ship-it-launch-kit/) | Claude skill: launch copy written from your actual code | [Live on Agensi](https://www.agensi.io/skills/launch-copy-from-your-code) |
 | [README Reality Check](readme-reality-check/) | Claude skill: does your README match your code? | Built and tested (free) |
 | [Chrome Store Prep](chrome-store-prep/) | Claude skill: Chrome Web Store permissions, privacy answers and listing from your code | Built and tested |
 | [Receipts to Expense Report](receipts-to-expense-report/) | Claude skill: receipt photos to an Excel report with formula totals | Built and tested |

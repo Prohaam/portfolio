@@ -1,6 +1,6 @@
 # Ship It: Launch Copy Written From Your Actual Code
 
-**Type:** Claude skill
+**Type:** Claude skill · **Get it:** [Agensi](https://www.agensi.io/skills/launch-copy-from-your-code) · 6.99 USD one-time
 
 AI launch copy tends to promise features that are still TODOs and "trusted by thousands" with zero users. Ship It reads your repo first, so every feature in the copy points to the file that implements it.
 
