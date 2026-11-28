@@ -16,6 +16,7 @@ The full source of paid tools is not published here.
 | [KindReply](kindreply/) | Claude skill: kind, ready-to-send replies to customer messages for Etsy and Shopify sellers | [Live on Agensi](https://www.agensi.io/skills/kindreply-customer-reply-writer-for-etsy-shopify-sellers) |
 | [Social Voice Writer](social-voice-writer/) | Claude skill: social posts in your own voice | [Live on Agensi](https://www.agensi.io/skills/posts-nobody-can-tell-are-ai-claude-writes-in-your-voice) |
 | [Viral Prompt Family](viral-prompt-family/) | Five prompts for hooks, short-video scripts, UGC ads, analytics, content planning | Submitted to PromptBase; [three prompts live](viral-prompt-family/#also-live-on-promptbase) |
+| [Roblox Game Maker](roblox-game-maker/) | Prompt: a beginner Roblox obby with a Studio build plan and full Lua scripts | [Live on PromptBase](https://promptbase.com/prompt/roblox-game-maker-with-full-lua-scripts-2) |
 | [Deadlock Hero Shorts](deadlock-hero-shorts/) | My video pipeline: voiceover + gameplay to a finished 60-second Short | Used on my channel |
 
 ## How I build
