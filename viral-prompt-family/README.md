@@ -15,6 +15,7 @@ Five prompts for creators, each with a fixed output structure and no invented fa
 ## Also live on PromptBase
 
 - [Viral Social Media Script Generator](https://promptbase.com/prompt/viral-social-media-script-generator) (5.99 USD): three hook options, a timed script with visual directions, a call to action, and a caption with hashtags for Instagram, LinkedIn and TikTok.
+- [Instagram Carousel Maker With Captions](https://promptbase.com/prompt/instagram-carousel-maker-with-captions-2) (3.99 USD): from one topic, a ready-to-post Instagram or LinkedIn carousel with slide text, Canva design notes, colors, fonts, caption and hashtags.
 
 ## How they were tested
 
